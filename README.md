@@ -1,0 +1,1 @@
+## Develop the book's concept, outline, characters, and world with using CrewAI and Langchain Groq
